@@ -15,8 +15,7 @@ Highly motivated developer with a strong foundation in both Frontend and Backend
 ---
 
 ### 🚀 Featured Project
-**SmartCart** - A full-stack web application for smart shopping and price comparison between supermarket chains.
-- Built with: React, Node.js, Express, PostgreSQL, and OpenAI API.
+**[SmartCart](https://github.com/diversi-tech/smartcart)** - A full-stack web application for smart shopping...- Built with: React, Node.js, Express, PostgreSQL, and OpenAI API.
 
 ---
 
