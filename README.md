@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm Yehudit! 👋
 
-<!--
-**Yehudit-Soko/Yehudit-Soko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | Practical Software Engineer
+Highly motivated developer with a strong foundation in both Frontend and Backend technologies. Graduate with a 97 average, passionate about building efficient, scalable, and user-friendly applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+- **Languages:** C#, Java, TypeScript, JavaScript, Python, C++, C
+- **Frontend:** React, Redux, HTML5, CSS3, Bootstrap, Tailwind CSS
+- **Backend:** .NET Core, Web API, Node.js, Spring Boot
+- **Databases:** SQL Server, MongoDB, PostgreSQL, Supabase
+- **Tools:** Git, Docker, Swagger, Postman, Jira
+
+---
+
+### 🚀 Featured Project
+**SmartCart** - A full-stack web application for smart shopping and price comparison between supermarket chains.
+- Built with: React, Node.js, Express, PostgreSQL, and OpenAI API.
+
+---
+
+### 📫 How to reach me
+- **Email:** YEHUDIT178309@gmail.com
